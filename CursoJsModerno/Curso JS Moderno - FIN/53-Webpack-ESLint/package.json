@@ -6,7 +6,7 @@
   "scripts": {
     "babel": "babel entrada.js --out-file salida.js --presets=@babel/preset-env",
     "webpack": "webpack",
-    "dev": "concurrently --kill-others \"npm run watch\" \"webpack-dev-server\"",
+    "dev": "node init && concurrently --kill-others \"npm run watch\" \"webpack-dev-server\"",
     "watch": "webpack --w"
   },
   "author": "Juan De la torre",

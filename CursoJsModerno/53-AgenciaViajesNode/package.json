@@ -4,7 +4,7 @@
   "description": "Primer proyecto con Node.js",
   "main": "index.js",
   "scripts": {
-    "dev": "nodemon index.js"
+    "dev": "node init && nodemon index.js"
   },
   "type": "module",
   "author": "Gustavo",
